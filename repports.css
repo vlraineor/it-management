@@ -1,0 +1,140 @@
+body {
+     margin: 0;
+      font-family: Arial, sans-serif;
+       background-image: url("ye.jpg");
+      background-position: center;
+      background-size: cover;
+}
+ .aside {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 200px;
+      height: 100vh;
+       background-color: #1f2d3d;
+      color: #fff;
+      border-right: 1px solid #ccc;
+      padding: 20px 0;
+    }
+        
+
+    .aside h1 {
+      text-align: center;
+      color: #fff;
+      font-size: 30px;
+      margin-bottom: 30px;
+    }
+
+    .aside ul {
+      list-style: none;
+      padding: 0;
+    }
+
+   .aside ul li a{
+      padding: 12px 20px;
+      font-weight: bold;
+      color:  #fff;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+    }
+     .aside ul li  :hover {
+      padding: 12px 20px;
+      font-weight: bold;
+      color: #0dd690;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      background-color: #d1ecf1;
+     }
+  .aside ul li.active:hover {
+      
+      border-left: 4px solid #007bff;
+    }
+   .main {
+      margin-left: 220px;
+      padding: 20px;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .search {
+      flex: 1;
+      margin-left:  70%;
+    }
+
+    .search input {
+      width: 60%;
+      padding: 8px 12px;
+      border-radius: 20px;
+      border: 1px solid #ccc;
+    }
+
+    .header-icons {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      font-size: 20px;
+      cursor: pointer;
+     
+    }
+
+    h2 {
+      margin: 20px 0;
+      color: black;
+    }
+
+.card-report {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 700px;
+  margin: 40px auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.08);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.card-report .form-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.card-report .form-item label {
+  font-weight: 500;
+  font-size: 15px;
+  color: #333;
+}
+
+.card-report .input {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  background-color: #f9f9f9;
+}
+
+.card-report .form-actions {
+  text-align: right;
+}
+
+.card-report .btn-blue {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.card-report .btn-blue:hover {
+  background-color: #0056b3;
+}

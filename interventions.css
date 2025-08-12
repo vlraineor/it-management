@@ -1,0 +1,200 @@
+ 
+     
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-image: url("ye.jpg");
+      background-position: center;
+      background-size: cover;
+    }
+    .container {
+      display: flex;
+      min-height: 100vh;
+    }
+    .sidebar {
+      width: 220px;
+  background-color: #fff;
+  border-right: 1px solid #ccc;
+  height: 100vh;
+  padding: 10px;
+    background-color: #1f2d3d;
+      color: #fff;
+    }
+    .sidebar h2 {
+      color: #fff;
+      margin-bottom: 30px;
+    }
+    .sidebar ul {
+      list-style: none;
+    }
+   .sidebar ul li a{
+     padding: 12px 20px;
+      font-weight: bold;
+      color:  #fff;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+    }
+    .sidebar ul li a:hover {
+      padding: 12px 20px;
+      font-weight: bold;
+      color: #0dd690;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      background-color: #d1ecf1;
+    }
+
+
+    .sidebar ul li.active:hover {
+      
+      border-left: 4px solid #007bff;
+    }
+    .sidebar i {
+      margin-right: 10px;
+      color: #fff;
+    }
+    .main-content {
+      flex: 1;
+      padding: 20px;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    .header input {
+      padding: 8px 15px;
+      border-radius: 20px;
+      border: 1px solid #ccc;
+      width: 300px;
+    }
+    .header-icons {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+   
+    .content {
+      display: flex;
+      gap: 20px;
+    }
+     .add-btn {
+  background: #007BFF;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 10px;
+
+ }
+    .interventions, .planning {
+      background: #fff;
+      padding: 15px;
+      border-radius: 10px;
+      flex: 1;
+    }
+    .intervention-card {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 10px;
+      align-items: center;
+    }
+    .intervention-card img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+    }
+    .calendar {
+      overflow-x: auto;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px;
+      text-align: center;
+    }
+   
+ 
+    .intervention-form-popup {
+      display: none;
+      position: absolute;
+      top: 120px;
+      left: 35%;
+      background-color: white;
+      border: 2px solid #1598ea;
+      border-radius: 10px;
+      padding: 20px;
+      z-index: 999;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      width: 300px;
+    }
+
+    .intervention-form-popup h3 {
+      margin-top: 0;
+      color: #1598ea;
+    }
+
+    .intervention-form-popup form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .intervention-form-popup label {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .intervention-form-popup input,
+    .intervention-form-popup select {
+      padding: 8px;
+      margin-top: 4px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    .intervention-form-popup button {
+      margin-top: 12px;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    #formAjout button[type="submit"] {
+      background-color: #1598ea;
+      color: white;
+    }
+
+    #fermerForm {
+      background-color: #ccc;
+      color: black;
+    }
+  .edit-btn, .delete-btn, .save-btn, .cancel-btn {
+  padding: 4px 8px;
+  margin: 2px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.edit-btn, .save-btn {
+  background-color: #1598ea;
+  color: white;
+}
+
+.delete-btn, .cancel-btn {
+  background-color: #ccc;
+  color: black;
+}

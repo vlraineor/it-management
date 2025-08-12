@@ -1,0 +1,175 @@
+
+   body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+     background-image: url("ye.jpg");
+      background-position: center;
+      background-size: cover;
+}
+
+.app {
+  display: flex;
+}
+
+.sidebar {
+  width: 220px;
+  border-right: 1px solid #ccc;
+  height: 100vh;
+  padding: 10px;
+   background-color: #1f2d3d;
+      color: #fff;
+}
+
+.logo {
+  color:#fff;
+  font-size: 30px;
+  text-align: center;
+}
+
+ .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+
+   
+
+      .sidebar ul li a {
+      padding: 12px 20px;
+      font-weight: bold;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+       color: white; 
+  text-decoration: none;
+    }
+       .sidebar ul li :hover {
+      padding: 12px 20px;
+      font-weight: bold;
+      color: #079e55;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      background-color: #d1ecf1;
+  text-decoration: none;
+    }
+
+
+
+    .sidebar ul li.active:hover {
+      
+      border-left: 4px solid #007bff;
+    }
+ .sidebar i {
+      margin-right: 10px;
+      color: #fff;
+    }
+.main-content {
+  flex: 1;
+  padding: 20px;
+  
+  background-size: cover;
+  background-position: center;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-bar input {
+  margin: 5px auto;
+  float: right;
+  padding: 10px;
+  width: 250px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin-top: 20px;
+  margin-right: 50px;
+}
+.icons-bar {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+  margin-top: 5%;
+
+}
+ .add-btn {
+  background: #007BFF;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 10px;
+
+  
+ }
+.equipement-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+.equipment-table th,
+.equipment-table td {
+  padding: 10px;
+  border: 1px solid #ccc;
+  text-align: center;
+  width: 10%;
+  background: whitesmoke;
+  
+}
+.status {
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.9em;
+}
+
+.in-service {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.down {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+.stock {
+  background-color: #d1ecf1;
+  color: #0c5460;
+}
+
+.maintenance {
+  background-color: #fff3cd;
+  color: #856404;
+}
+.actions {
+  font-size: 1.2em;
+  cursor: pointer;
+}
+button {
+  width: 130px;
+  
+}
+button:hover {
+  width: 130px;
+  border: 2px solid #0dd690;
+}
+h2 {
+  margin: 20px 0;
+  color: #fff;
+  font-size: 30px;
+}
+

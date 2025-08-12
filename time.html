@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Intervention Date Range</title>
+</head>
+<body>
+      <div id="language-switcher">
+        <label for="lang-select">Choose Language:</label>
+        <select id="lang-select">
+            <option value="en">English</option>
+            <option value="es">Español</option>
+            <option value="fr">Français</option>
+        </select>
+    </div>
+  <h2>Set Intervention Period</h2>
+
+  <form id="interventionForm">
+    <label for="startDate">Start Date:</label>
+    <input type="date" id="startDate" name="start_date" required><br><br>
+
+    <label for="endDate">End Date:</label>
+    <input type="date" id="endDate" name="end_date" required><br><br>
+
+    <!-- Hidden timestamp -->
+    <input type="hidden" id="timestamp" name="created_at">
+
+    <input type="submit" value="Save Dates">
+  </form>
+
+  <p id="output"></p>
+
+  <script>
+    document.getElementById("interventionForm").addEventListener("submit", function(event) {
+      event.preventDefault(); // Stop default form submission
+
+      const startDate = document.getElementById("startDate").value;
+      const endDate = document.getElementById("endDate").value;
+
+      // Optional: ensure end date is not before start date
+      if (endDate < startDate) {
+        alert("End date cannot be before start date.");
+        return;
+      }
+
+      // Get current date and time (when submitted)
+      const now = new Date();
+      const formatted = now.toLocaleString(); // e.g., "8/5/2025, 1:32:45 AM"
+
+      // Store in hidden input (to send to server)
+      document.getElementById("timestamp").value = formatted;
+
+      // Output result
+      document.getElementById("output").innerText = 
+        `Intervention from ${startDate} to ${endDate} was recorded at ${formatted}`;
+
+      // If you want to send to server now:
+      // this.submit();
+    });
+        // Example for data attributes (simplified)
+    document.getElementById('lang-select').addEventListener('change', function() {
+        const selectedLang = this.value;
+        document.querySelectorAll('[data-lang]').forEach(element => {
+            element.textContent = element.dataset[selectedLang];
+        });
+    });
+  </script>
+</body>
+</html>
